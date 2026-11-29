@@ -9,4 +9,6 @@ export const cafeProducts: Product[] = [
   { id: "cafe-6", name: "Flaskeøl 33 cl.", price: 45, emoji: "🍺", index: 5 },
   { id: "cafe-7", name: "Æbleskiver (3 stk.)", price: 40, emoji: "🥞", index: 6 },
   { id: "cafe-8", name: "Småkager", price: 30, emoji: "🍪", index: 7 },
+  { id: "cafe-9", name: "Rødkål", price: 35, emoji: "🥬", index: 8 },
+  { id: "cafe-10", name: "Salt", price: 35, emoji: "🧂", index: 9 },
 ];
